@@ -1,0 +1,7 @@
+.css-table-master .css-overlay {
+    top: -5px !important
+}
+
+.table-master:has(tbody tr:nth-child(10)) tr:last-child .overlay-custom {
+  top: -100px !important;
+}

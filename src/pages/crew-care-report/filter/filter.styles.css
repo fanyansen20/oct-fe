@@ -1,0 +1,23 @@
+.css-14to7pq-control{
+    @apply !h-[40px]
+} 
+
+.datepicker-custom > .css-month-year-picker-container .css-month-year-picker-input-container{
+    @apply rounded-[5px] text-size-XS
+}
+
+.datepicker-custom > .css-month-year-picker-container label p {
+    @apply text-size-XS
+}
+
+.month-year-picker-month-options > div > div {
+    @apply text-[#525D73] hover:bg-[#EFF7FF] hover:!text-[#2766A5]
+}
+
+.months {
+    @apply border-r
+}
+
+.ri-calendar-event-line {
+    @apply !pl-[8px] border-[#909baf]
+}

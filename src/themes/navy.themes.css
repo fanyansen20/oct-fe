@@ -1,0 +1,10 @@
+body.navy-themes {
+    /* ------ Dynamic Loglines Colors ------ */
+    --loglines-brand-v1: #f0f7fc;
+    --loglines-brand-v2: #d2e6f5;
+    --loglines-brand-v3: #68adde;
+    --loglines-brand-v4: #34709b;
+    --loglines-brand-v5: #1a486a;
+    --loglines-brand-v6: #001b40;
+    --loglines-brand-v7: #000126;
+}

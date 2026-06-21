@@ -1,0 +1,11 @@
+.title {
+    @apply text-size-XS text-[#2766A5]
+}
+.sub-title {
+    @apply text-size-S text-[#525D73]
+}
+
+.custom-overlay{
+    @apply right-[20px] !w-[180px]
+}
+

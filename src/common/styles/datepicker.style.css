@@ -1,0 +1,3 @@
+.rdp-month > div > div {
+    @apply justify-around
+}

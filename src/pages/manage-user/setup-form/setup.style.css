@@ -1,0 +1,11 @@
+.create-action1.css-form-input-container{
+    @apply w-full
+}
+.create-action1.css-form-input-container > div > button {
+    @apply bg-transparent
+}
+
+.create-action1.css-form-input-container > div > button > .ri-eye-line,
+.create-action1.css-form-input-container > div > button > .ri-eye-off-line {
+    @apply !top-0 relative
+}

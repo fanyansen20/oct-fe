@@ -1,0 +1,9 @@
+.css-loglines-button.check-button {
+  @apply !h-[20px];
+}
+.button-yansen-secondary[disabled],
+.button-yansen-secondary:disabled {
+  border-color: #e0e5ef;
+  color: #909baf;
+  background-color: #e0e5ef;
+}

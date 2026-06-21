@@ -1,0 +1,41 @@
+.datepicker-custom .css-input-container input {
+    @apply border-0 rounded-none
+}
+
+.datepicker-custom .css-date-input-single-container {
+    @apply border rounded border-[#C1C9DA]
+}
+
+.datepicker-custom .css-right-icon {
+    @apply !border-l-0
+}
+
+.css-date-input-single-container:has(input:disabled) {
+    background-color: #e0e5ef;
+    cursor: not-allowed;
+}
+
+.css-input-label-div:has(input:disabled) {
+    background-color: #e0e5ef !important;
+}
+
+/* Add this to a global stylesheet, e.g., login.style.css */
+.view-mode .react-select__control {
+  background-color: #f5f5f5 !important;
+  border-color: #ccc !important;
+  cursor: not-allowed !important;
+}
+
+.view-mode .custom textarea {
+  background-color: #f5f5f5 !important;
+  border-color: #ccc !important;
+  cursor: not-allowed !important;
+}
+
+.coaching + .css-table-master-footer > div {
+    @apply m-0
+}
+
+.coaching + .css-table-master-footer {
+    @apply !border-0
+}

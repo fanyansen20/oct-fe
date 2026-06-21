@@ -1,0 +1,1723 @@
+:root {
+  /* ------ Loglines Support Color ------ */
+  --loglines-white: #ffffff;
+  --loglines-black: #222222;
+
+  /* ------ Dynamic Loglines Colors ------ */
+  --loglines-brand-v1: #f1f3f7;
+  --loglines-brand-v2: #d7dce5;
+  --loglines-brand-v3: #98a3bb;
+  --loglines-brand-v4: #55617b;
+  --loglines-brand-v5: #36435c;
+  --loglines-brand-v6: #2a3547;
+  --loglines-brand-v7: #1b2433;
+
+  /* ------ yansen Grey Blue Colors ------ */
+  --yansen-greyblue-v1: #d1d7e2;
+  --yansen-greyblue-v2: #7a869b;
+  --yansen-greyblue-v3: #36435c;
+  --yansen-greyblue-v4: #2c364a;
+  --yansen-greyblue-v5: #1f2838;
+
+  /* ------ Dynamic yansen Blue ------ */
+  --yansen-blue-v1: #b2d8ff;
+  --yansen-blue-v2: #74a8dc;
+  --yansen-blue-v3: #2766a5;
+  --yansen-blue-v4: #003367;
+  --yansen-blue-v5: #00264c;
+
+  /* ------ Dynamic yansen Green ------ */
+  --yansen-green-v1: #ddfbe9;
+  --yansen-green-v2: #bde8cf;
+  --yansen-green-v3: #76b791;
+  --yansen-green-v4: #47815f;
+  --yansen-green-v5: #2f6947;
+
+  /* ------ Dynamic yansen Gray ------ */
+  --yansen-gray-v1: #e0e5ef;
+  --yansen-gray-v2: #c1c9da;
+  --yansen-gray-v3: #909baf;
+  --yansen-gray-v4: #6f798c;
+  --yansen-gray-v5: #525d73;
+  --yansen-gray-v6: #3e4a61; /* Slightly darker than v5 */
+  --yansen-gray-v7: #2d3950; /* Deeper blue-gray */
+  --yansen-gray-v8: #1c2740; /* Darker shade, more saturated */
+  --yansen-gray-v9: #0b162f; /* Very dark, near navy-gray */
+
+  /* ------ yansen Sky Blue Colors ------ */
+  --yansen-skyblue-v1: #d9f3f9;
+  --yansen-skyblue-v2: #93d3e3;
+  --yansen-skyblue-v3: #54afc8;
+  --yansen-skyblue-v4: #3289a1;
+  --yansen-skyblue-v5: #1c5d6f;
+
+  /* ------ yansen Pale Blue ------ */
+  --yansen-paleblue-v1: #eef7f8;
+  --yansen-paleblue-v2: #d6e9ec;
+  --yansen-paleblue-v3: #b7d6db;
+  --yansen-paleblue-v4: #7ca2a6;
+  --yansen-paleblue-v5: #4e6c6f;
+
+  /* ------ yansen Leaf Green ------ */
+  --yansen-leafgreen-v1: #f3f8de;
+  --yansen-leafgreen-v2: #c7d495;
+  --yansen-leafgreen-v3: #97b03b;
+  --yansen-leafgreen-v4: #6d822a;
+  --yansen-leafgreen-v5: #465218;
+  --yansen-leafgreen-v6: #5a6c19;
+
+  /* ------ yansen Chalk White ------ */
+  --yansen-chalkwhite-v1: #fcfbfa;
+  --yansen-chalkwhite-v2: #f7f5f3;
+  --yansen-chalkwhite-v3: #f2eeeb;
+  --yansen-chalkwhite-v4: #c5c1be;
+  --yansen-chalkwhite-v5: #9f9b98;
+
+  /* ------ yansen Yellow ------ */
+  --yansen-yellow-v1: #e7dab0;
+  --yansen-yellow-v2: #f8e5a6;
+  --yansen-yellow-v3: #f2d473;
+  --yansen-yellow-v4: #c5a93f;
+  --yansen-yellow-v5: #a08329;
+  --yansen-yellow-v6: #8d762e;
+
+  /* ------ yansen Burn Orange ------ */
+  --yansen-burnorange-v1: #fae6e0;
+  --yansen-burnorange-v2: #dab7aa;
+  --yansen-burnorange-v3: #d47b5c;
+  --yansen-burnorange-v4: #b45e43;
+  --yansen-burnorange-v5: #823b29;
+  --yansen-burnorange-v6: #8e4a32;
+
+  /* ------ Basic Loglines Colors ------ */
+  /* ------ Basic Main Gray ------ */
+  --loglines-gray-v1: var(--yansen-gray-v1);
+  --loglines-gray-v2: var(--yansen-gray-v2);
+  --loglines-gray-v3: var(--yansen-gray-v3);
+  --loglines-gray-v4: var(--yansen-gray-v4);
+  --loglines-gray-v5: var(--yansen-gray-v5);
+  --loglines-gray-v6: var(--yansen-gray-v6);
+  --loglines-gray-v7: var(--yansen-gray-v7);
+  --loglines-gray-v8: var(--yansen-gray-v8);
+  --loglines-gray-v9: var(--yansen-gray-v9);
+
+  /* ------ Basic Main Status ------ */
+  --loglines-red-v1: var(--yansen-burnorange-v1);
+  --loglines-red-v2: var(--yansen-burnorange-v2);
+  --loglines-red-v3: var(--yansen-burnorange-v3);
+  --loglines-red-v4: var(--yansen-burnorange-v4);
+  --loglines-yellow-v1: var(--yansen-yellow-v1);
+  --loglines-yellow-v2: var(--yansen-yellow-v2);
+  --loglines-yellow-v3: var(--yansen-yellow-v3);
+  --loglines-yellow-v4: var(--yansen-yellow-v4);
+  --loglines-green-v1: var(--yansen-green-v1);
+  --loglines-green-v2: var(--yansen-green-v2);
+  --loglines-green-v3: var(--yansen-green-v3);
+  --loglines-green-v4: var(--yansen-green-v4);
+
+  /* ------ Loglines Extra ------ */
+  --loglines-extra-red-v1: #fcdae2;
+  --loglines-extra-red-v2: #f04770;
+  --loglines-extra-red-v3: #fce4da;
+  --loglines-extra-red-v4: #f07a47;
+  --loglines-extra-yellow-v1: #fff6e1;
+  --loglines-extra-yellow-v2: #ffd167;
+  --loglines-extra-yellow-v3: #fff7c5;
+  --loglines-extra-yellow-v4: #fbe551;
+  --loglines-extra-green-v1: #e5fcda;
+  --loglines-extra-green-v2: #7df047;
+  --loglines-extra-green-v3: #cdf7ec;
+  --loglines-extra-green-v4: #06d7a0;
+  --loglines-extra-blue-v1: #cdf4f7;
+  --loglines-extra-blue-v2: #06cad7;
+  --loglines-extra-blue-v3: #dadefc;
+  --loglines-extra-blue-v4: #4758f0;
+  --loglines-extra-violet-v1: #eddafc;
+  --loglines-extra-violet-v2: #a647f0;
+  --loglines-extra-violet-v3: #fcdaf5;
+  --loglines-extra-violet-v4: #f047cb;
+}
+
+/* Bg Color */
+.themes-bg-gray-v1 {
+  background-color: var(--loglines-gray-v1);
+}
+
+.themes-bg-gray-v2 {
+  background-color: var(--loglines-gray-v2);
+}
+
+.themes-bg-gray-v3 {
+  background-color: var(--loglines-gray-v3);
+}
+
+.themes-bg-gray-v4 {
+  background-color: var(--loglines-gray-v4);
+}
+
+.themes-bg-gray-v5 {
+  background-color: var(--loglines-gray-v5);
+}
+
+.themes-bg-gray-v6 {
+  background-color: var(--loglines-gray-v6);
+}
+
+.themes-bg-gray-v7 {
+  background-color: var(--loglines-gray-v7);
+}
+
+.themes-bg-gray-v8 {
+  background-color: var(--loglines-gray-v8);
+}
+
+.themes-bg-gray-v9 {
+  background-color: var(--loglines-gray-v9);
+}
+
+.themes-bg-red-v1 {
+  background-color: var(--loglines-red-v1);
+}
+
+.themes-bg-red-v2 {
+  background-color: var(--loglines-red-v2);
+}
+
+.themes-bg-red-v3 {
+  background-color: var(--loglines-red-v3);
+}
+
+.themes-bg-red-v4 {
+  background-color: var(--loglines-red-v4);
+}
+
+.themes-bg-extra-red-v1 {
+  background-color: var(--loglines-extra-red-v1);
+}
+
+.themes-bg-extra-red-v2 {
+  background-color: var(--loglines-extra-red-v2);
+}
+
+.themes-bg-extra-red-v3 {
+  background-color: var(--loglines-extra-red-v3);
+}
+
+.themes-bg-extra-red-v4 {
+  background-color: var(--loglines-extra-red-v4);
+}
+
+.themes-bg-yellow-v1 {
+  background-color: var(--loglines-yellow-v1);
+}
+
+.themes-bg-yellow-v2 {
+  background-color: var(--loglines-yellow-v2);
+}
+
+.themes-bg-yellow-v3 {
+  background-color: var(--loglines-yellow-v3);
+}
+
+.themes-bg-yellow-v4 {
+  background-color: var(--loglines-yellow-v4);
+}
+
+.themes-bg-extra-yellow-v1 {
+  background-color: var(--loglines-extra-yellow-v1);
+}
+
+.themes-bg-extra-yellow-v2 {
+  background-color: var(--loglines-extra-yellow-v2);
+}
+
+.themes-bg-extra-yellow-v3 {
+  background-color: var(--loglines-extra-yellow-v3);
+}
+
+.themes-bg-extra-yellow-v4 {
+  background-color: var(--loglines-extra-blue-v4);
+}
+
+.themes-bg-yellow-v1 {
+  background-color: var(--loglines-yellow-v1);
+}
+
+.themes-bg-yellow-v2 {
+  background-color: var(--loglines-yellow-v2);
+}
+
+.themes-bg-yellow-v3 {
+  background-color: var(--loglines-yellow-v3);
+}
+
+.themes-bg-yellow-v4 {
+  background-color: var(--loglines-yellow-v4);
+}
+
+.themes-bg-yansen-yellow-v1 {
+  background-color: var(--yansen-yellow-v1);
+}
+
+.themes-bg-yansen-yellow-v2 {
+  background-color: var(--yansen-yellow-v2);
+}
+
+.themes-bg-yansen-yellow-v3 {
+  background-color: var(--yansen-yellow-v3);
+}
+
+.themes-bg-yansen-yellow-v4 {
+  background-color: var(--yansen-yellow-v4);
+}
+
+.themes-bg-yansen-yellow-v5 {
+  background-color: var(--yansen-yellow-v5);
+}
+
+.themes-bg-burnorange-v1 {
+  background-color: var(--yansen-burnorange-v1);
+}
+
+.themes-bg-burnorange-v2 {
+  background-color: var(--yansen-burnorange-v2);
+}
+
+.themes-bg-burnorange-v3 {
+  background-color: var(--yansen-burnorange-v3);
+}
+
+.themes-bg-burnorange-v4 {
+  background-color: var(--yansen-burnorange-v4);
+}
+
+.themes-bg-burnorange-v5 {
+  background-color: var(--yansen-burnorange-v5);
+}
+
+.themes-bg-extra-blue-v1 {
+  background-color: var(--loglines-extra-blue-v1);
+}
+
+.themes-bg-extra-blue-v2 {
+  background-color: var(--loglines-extra-blue-v2);
+}
+
+.themes-bg-extra-blue-v3 {
+  background-color: var(--loglines-extra-blue-v3);
+}
+
+.themes-bg-extra-blue-v4 {
+  background-color: var(--loglines-extra-blue-v4);
+}
+
+.themes-bg-extra-green-v1 {
+  background-color: var(--loglines-extra-green-v1);
+}
+
+.themes-bg-extra-green-v2 {
+  background-color: var(--loglines-extra-green-v2);
+}
+
+.themes-bg-extra-green-v3 {
+  background-color: var(--loglines-extra-green-v3);
+}
+
+.themes-bg-extra-green-v4 {
+  background-color: var(--loglines-extra-green-v4);
+}
+
+.themes-bg-extra-violet-v1 {
+  background-color: var(--loglines-extra-violet-v1);
+}
+
+.themes-bg-extra-violet-v2 {
+  background-color: var(--loglines-extra-violet-v2);
+}
+
+.themes-bg-extra-violet-v3 {
+  background-color: var(--loglines-extra-violet-v3);
+}
+
+.themes-bg-extra-violet-v4 {
+  background-color: var(--loglines-extra-violet-v4);
+}
+
+.themes-bg-green-v1 {
+  background-color: var(--loglines-green-v1);
+}
+
+.themes-bg-green-v2 {
+  background-color: var(--loglines-green-v2);
+}
+
+.themes-bg-green-v3 {
+  background-color: var(--loglines-green-v3);
+}
+
+.themes-bg-green-v4 {
+  background-color: var(--loglines-green-v4);
+}
+
+.themes-bg-extra-blue-v2 {
+  background-color: var(--loglines-extra-blue-v2);
+}
+
+.themes-bg-extra-red-v4 {
+  background-color: var(--loglines-extra-red-v4);
+}
+
+.themes-bg-extra-violet-v2 {
+  background-color: var(--loglines-extra-violet-v2);
+}
+
+/* Hover Bg Color */
+.themes-bg-hover-white:hover {
+  background-color: var(--loglines-white);
+}
+.themes-bg-hover-gray-v1:hover {
+  background-color: var(--loglines-gray-v1);
+}
+
+.themes-bg-hover-gray-v2:hover {
+  background-color: var(--loglines-gray-v2);
+}
+
+.themes-bg-hover-gray-v3:hover {
+  background-color: var(--loglines-gray-v3);
+}
+
+.themes-bg-hover-gray-v4:hover {
+  background-color: var(--loglines-gray-v4);
+}
+
+.themes-bg-hover-gray-v5:hover {
+  background-color: var(--loglines-gray-v5);
+}
+
+.themes-bg-hover-gray-v6:hover {
+  background-color: var(--loglines-gray-v6);
+}
+
+.themes-bg-hover-gray-v7:hover {
+  background-color: var(--loglines-gray-v7);
+}
+
+.themes-bg-hover-gray-v8:hover {
+  background-color: var(--loglines-gray-v8);
+}
+
+.themes-bg-hover-gray-v9:hover {
+  background-color: var(--loglines-gray-v9);
+}
+
+.themes-bg-hover-red-v1:hover {
+  background-color: var(--loglines-red-v1);
+}
+
+.themes-bg-hover-red-v2:hover {
+  background-color: var(--loglines-red-v2);
+}
+
+.themes-bg-hover-red-v3:hover {
+  background-color: var(--loglines-red-v3);
+}
+
+.themes-bg-hover-red-v4:hover {
+  background-color: var(--loglines-red-v4);
+}
+
+.themes-bg-hover-yellow-v1:hover {
+  background-color: var(--loglines-yellow-v1);
+}
+
+.themes-bg-hover-yellow-v2:hover {
+  background-color: var(--loglines-yellow-v2);
+}
+
+.themes-bg-hover-yellow-v3:hover {
+  background-color: var(--loglines-yellow-v3);
+}
+
+.themes-bg-hover-yellow-v4:hover {
+  background-color: var(--loglines-yellow-v4);
+}
+
+.themes-bg-hover-green-v1:hover {
+  background-color: var(--loglines-green-v1);
+}
+
+.themes-bg-hover-green-v2:hover {
+  background-color: var(--loglines-green-v2);
+}
+
+.themes-bg-hover-green-v3:hover {
+  background-color: var(--loglines-green-v3);
+}
+
+.themes-bg-hover-green-v4:hover {
+  background-color: var(--loglines-green-v4);
+}
+
+/* Text Color */
+.themes-text-gray-v1 {
+  color: var(--loglines-gray-v1);
+}
+
+.themes-text-gray-v2 {
+  color: var(--loglines-gray-v2);
+}
+
+.themes-text-gray-v3 {
+  color: var(--loglines-gray-v3);
+}
+
+.themes-text-gray-v4 {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-text-gray-v5 {
+  color: var(--loglines-gray-v5);
+}
+
+.themes-text-gray-v6 {
+  color: var(--loglines-gray-v6);
+}
+
+.themes-text-gray-v7 {
+  color: var(--loglines-gray-v7);
+}
+
+.themes-text-gray-v8 {
+  color: var(--loglines-gray-v8);
+}
+
+.themes-text-gray-v9 {
+  color: var(--loglines-gray-v9);
+}
+
+.themes-text-red-v1 {
+  color: var(--loglines-red-v1);
+}
+
+.themes-text-red-v2 {
+  color: var(--loglines-red-v2);
+}
+
+.themes-text-red-v3 {
+  color: var(--loglines-red-v3);
+}
+
+.themes-text-red-v4 {
+  color: var(--loglines-red-v4);
+}
+
+.themes-bg-chalkwhite-v1 {
+  background-color: var(--yansen-chalkwhite-v1);
+}
+
+.themes-bg-chalkwhite-v2 {
+  background-color: var(--yansen-chalkwhite-v2);
+}
+
+.themes-bg-chalkwhite-v3 {
+  background-color: var(--yansen-chalkwhite-v3);
+}
+
+.themes-bg-chalkwhite-v4 {
+  background-color: var(--yansen-chalkwhite-v4);
+}
+
+.themes-bg-chalkwhite-v5 {
+  background-color: var(--yansen-chalkwhite-v5);
+}
+
+.themes-text-yellow-v1 {
+  color: var(--loglines-yellow-v1);
+}
+
+.themes-text-yellow-v2 {
+  color: var(--loglines-yellow-v2);
+}
+
+.themes-text-yellow-v3 {
+  color: var(--loglines-yellow-v3);
+}
+
+.themes-text-yellow-v4 {
+  color: var(--loglines-yellow-v4);
+}
+
+.themes-text-green-v1 {
+  color: var(--loglines-green-v1);
+}
+
+.themes-text-green-v2 {
+  color: var(--loglines-green-v2);
+}
+
+.themes-text-green-v3 {
+  color: var(--loglines-green-v3);
+}
+
+.themes-text-green-v4 {
+  color: var(--loglines-green-v4);
+}
+
+.themes-text-white {
+  color: var(--loglines-white);
+}
+
+.themes-text-black {
+  color: var(--loglines-black);
+}
+
+.themes-text-extra-blue-v1 {
+  color: var(--loglines-extra-blue-v1);
+}
+
+.themes-text-extra-blue-v2 {
+  color: var(--loglines-extra-blue-v2);
+}
+
+.themes-text-extra-blue-v3 {
+  color: var(--loglines-extra-blue-v3);
+}
+
+.themes-text-extra-blue-v4 {
+  color: var(--loglines-extra-blue-v4);
+}
+
+.themes-text-extra-green-v1 {
+  color: var(--loglines-extra-green-v1);
+}
+
+.themes-text-extra-green-v2 {
+  color: var(--loglines-extra-green-v2);
+}
+
+.themes-text-extra-green-v3 {
+  color: var(--loglines-extra-green-v3);
+}
+
+.themes-text-extra-green-v4 {
+  color: var(--loglines-extra-green-v4);
+}
+
+.themes-text-extra-violet-v1 {
+  color: var(--loglines-extra-violet-v1);
+}
+
+.themes-text-extra-violet-v2 {
+  color: var(--loglines-extra-violet-v2);
+}
+
+.themes-text-extra-violet-v3 {
+  color: var(--loglines-extra-violet-v3);
+}
+
+.themes-text-extra-violet-v4 {
+  color: var(--loglines-extra-violet-v4);
+}
+
+/** ------ yansen TEXT COLOR ------ **/
+/* ------ TEXT COLOR - yansen Leaf Green ------ */
+.themes-text-yansen-leafgreen-v1 {
+  color: var(--yansen-leafgreen-v1);
+}
+
+.themes-text-yansen-leafgreen-v2 {
+  color: var(--yansen-leafgreen-v2);
+}
+
+.themes-text-yansen-leafgreen-v3 {
+  color: var(--yansen-leafgreen-v3);
+}
+
+.themes-text-yansen-leafgreen-v4 {
+  color: var(--yansen-leafgreen-v4);
+}
+
+.themes-text-yansen-leafgreen-v5 {
+  color: var(--yansen-leafgreen-v5);
+}
+.themes-text-yansen-leafgreen-v6 {
+  color: var(--yansen-leafgreen-v6);
+}
+
+/* ------ TEXT COLOR - yansen yansen Gray ------ */
+.themes-text-yansen-gray-v1 {
+  color: var(--yansen-gray-v1);
+}
+
+.themes-text-yansen-gray-v2 {
+  color: var(--yansen-gray-v2);
+}
+
+.themes-text-yansen-gray-v3 {
+  color: var(--yansen-gray-v3);
+}
+
+.themes-text-yansen-gray-v4 {
+  color: var(--yansen-gray-v4);
+}
+
+.themes-text-yansen-gray-v5 {
+  color: var(--yansen-gray-v5);
+}
+
+.themes-text-yansen-gray-v6 {
+  color: var(--yansen-gray-v6);
+}
+
+.themes-text-yansen-gray-v7 {
+  color: var(--yansen-gray-v7);
+}
+
+.themes-text-yansen-gray-v8 {
+  color: var(--yansen-gray-v8);
+}
+
+.themes-text-yansen-gray-v9 {
+  color: var(--yansen-gray-v9);
+}
+
+/* ------ TEXT COLOR - yansen Yellow ------ */
+.themes-text-yansen-yellow-v1 {
+  color: var(--yansen-yellow-v1);
+}
+
+.themes-text-yansen-yellow-v2 {
+  color: var(--yansen-yellow-v2);
+}
+
+.themes-text-yansen-yellow-v3 {
+  color: var(--yansen-yellow-v3);
+}
+
+.themes-text-yansen-yellow-v4 {
+  color: var(--yansen-yellow-v4);
+}
+
+.themes-text-yansen-yellow-v5 {
+  color: var(--yansen-yellow-v5);
+}
+
+.themes-text-yansen-yellow-v6 {
+  color: var(--yansen-yellow-v6);
+}
+
+/* ------ TEXT COLOR - yansen BurnOrange ------ */
+.themes-text-yansen-burnorange-v1 {
+  color: var(--yansen-burnorange-v1);
+}
+
+.themes-text-yansen-burnorange-v2 {
+  color: var(--yansen-burnorange-v2);
+}
+
+.themes-text-yansen-burnorange-v3 {
+  color: var(--yansen-burnorange-v3);
+}
+
+.themes-text-yansen-burnorange-v4 {
+  color: var(--yansen-burnorange-v4);
+}
+
+.themes-text-yansen-burnorange-v5 {
+  color: var(--yansen-burnorange-v5);
+}
+
+.themes-text-yansen-burnorange-v6 {
+  color: var(--yansen-burnorange-v6);
+}
+
+/* ------ TEXT COLOR - yansen Blue ------ */
+.themes-text-yansen-blue-v1 {
+  color: var(--yansen-blue-v1);
+}
+
+.themes-text-yansen-blue-v2 {
+  color: var(--yansen-blue-v2);
+}
+
+.themes-text-yansen-blue-v3 {
+  color: var(--yansen-blue-v3);
+}
+
+.themes-text-yansen-blue-v4 {
+  color: var(--yansen-blue-v4);
+}
+
+.themes-text-yansen-blue-v5 {
+  color: var(--yansen-blue-v5);
+}
+
+/* ------ BORDER COLOR - yansen Leaf Green ------ */
+.themes-border-yansen-leafgreen-v1 {
+  border-color: var(--yansen-leafgreen-v1);
+}
+
+.themes-border-yansen-leafgreen-v2 {
+  border-color: var(--yansen-leafgreen-v2);
+}
+
+.themes-border-yansen-leafgreen-v3 {
+  border-color: var(--yansen-leafgreen-v3);
+}
+
+.themes-border-yansen-leafgreen-v4 {
+  border-color: var(--yansen-leafgreen-v4);
+}
+
+.themes-border-yansen-leafgreen-v5 {
+  border-color: var(--yansen-leafgreen-v5);
+}
+
+.themes-border-yansen-leafgreen-v6 {
+  border-color: var(--yansen-leafgreen-v6);
+}
+
+/* ------ BORDER COLOR - yansen yansen Gray ------ */
+.themes-border-yansen-gray-v1 {
+  border-color: var(--yansen-gray-v1);
+}
+
+.themes-border-yansen-gray-v2 {
+  border-color: var(--yansen-gray-v2);
+}
+
+.themes-border-yansen-gray-v3 {
+  border-color: var(--yansen-gray-v3);
+}
+
+.themes-border-yansen-gray-v4 {
+  border-color: var(--yansen-gray-v4);
+}
+
+.themes-border-yansen-gray-v5 {
+  border-color: var(--yansen-gray-v5);
+}
+
+.themes-border-yansen-gray-v6 {
+  border-color: var(--yansen-gray-v6);
+}
+
+.themes-border-yansen-gray-v7 {
+  border-color: var(--yansen-gray-v7);
+}
+
+.themes-border-yansen-gray-v8 {
+  border-color: var(--yansen-gray-v8);
+}
+
+.themes-border-yansen-gray-v9 {
+  border-color: var(--yansen-gray-v9);
+}
+
+/* ------ BORDER COLOR - yansen Yellow ------ */
+.themes-border-yansen-yellow-v1 {
+  border-color: var(--yansen-yellow-v1);
+}
+
+.themes-border-yansen-yellow-v2 {
+  border-color: var(--yansen-yellow-v2);
+}
+
+.themes-border-yansen-yellow-v3 {
+  border-color: var(--yansen-yellow-v3);
+}
+
+.themes-border-yansen-yellow-v4 {
+  border-color: var(--yansen-yellow-v4);
+}
+
+.themes-border-yansen-yellow-v5 {
+  border-color: var(--yansen-yellow-v5);
+}
+
+.themes-border-yansen-yellow-v6 {
+  border-color: var(--yansen-yellow-v6);
+}
+
+/* ------ BORDER COLOR - yansen Burnorange ------ */
+.themes-border-yansen-burnorange-v1 {
+  border-color: var(--yansen-burnorange-v1);
+}
+
+.themes-border-yansen-burnorange-v2 {
+  border-color: var(--yansen-burnorange-v2);
+}
+
+.themes-border-yansen-burnorange-v3 {
+  border-color: var(--yansen-burnorange-v3);
+}
+
+.themes-border-yansen-burnorange-v4 {
+  border-color: var(--yansen-burnorange-v4);
+}
+
+.themes-border-yansen-burnorange-v5 {
+  border-color: var(--yansen-burnorange-v5);
+}
+
+.themes-border-yansen-burnorange-v6 {
+  border-color: var(--yansen-burnorange-v6);
+}
+
+/* ------ BORDER COLOR - yansen Blue ------ */
+.themes-border-yansen-blue-v1 {
+  border-color: var(--yansen-blue-v1);
+}
+
+.themes-border-yansen-blue-v2 {
+  border-color: var(--yansen-blue-v2);
+}
+
+.themes-border-yansen-blue-v3 {
+  border-color: var(--yansen-blue-v3);
+}
+
+.themes-border-yansen-blue-v4 {
+  border-color: var(--yansen-blue-v4);
+}
+
+.themes-border-yansen-blue-v5 {
+  border-color: var(--yansen-blue-v5);
+}
+
+/* Global Status */
+.themes-status-green {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-green span {
+  background-color: var(--loglines-green-v1);
+  color: var(--loglines-green-v4);
+}
+
+.themes-status-green:hover {
+  color: var(--loglines-green-v4);
+
+  span {
+    background-color: var(--loglines-green-v1);
+    color: var(--loglines-green-v4);
+  }
+}
+
+.themes-status-green.active,
+.themes-status-green.active:hover {
+  color: var(--loglines-green-v4);
+}
+
+.themes-status-green.active span,
+.themes-status-green.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-green-v3);
+  color: var(--loglines-white);
+}
+
+.themes-status-green.active .bottom-line {
+  background-color: var(--loglines-green-v3);
+}
+
+.themes-status-green-extra {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-green-extra span {
+  background-color: var(--loglines-extra-green-v1);
+  color: var(--loglines-extra-green-v4);
+}
+
+.themes-status-green-extra:hover {
+  color: var(--loglines-extra-green-v4);
+
+  span {
+    background-color: var(--loglines-extra-green-v1);
+    color: var(--loglines-extra-green-v4);
+  }
+}
+
+.themes-status-green-extra.active,
+.themes-status-green-extra.active:hover {
+  color: var(--loglines-extra-green-v4);
+}
+
+.themes-status-green-extra.active span,
+.themes-status-green-extra.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-green-v3);
+  color: var(--loglines-white);
+}
+
+.themes-status-green-extra.active .bottom-line {
+  background-color: var(--loglines-green-v3);
+}
+
+/* status yellow */
+.themes-status-yellow {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-yellow span {
+  background-color: var(--loglines-yellow-v1);
+  color: var(--loglines-yellow-v4);
+}
+
+.themes-status-yellow:hover {
+  color: var(--loglines-yellow-v4);
+
+  span {
+    background-color: var(--loglines-yellow-v1);
+    color: var(--loglines-yellow-v4);
+  }
+}
+
+.themes-status-yellow.active,
+.themes-status-yellow.active:hover {
+  color: var(--loglines-yellow-v4);
+}
+
+.themes-status-yellow.active span,
+.themes-status-yellow.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-yellow-v3);
+  color: var(--loglines-yellow-v4);
+}
+
+.themes-status-yellow.active .bottom-line {
+  background-color: var(--loglines-yellow-v3);
+}
+
+/* status red */
+.themes-status-red {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-red span {
+  background-color: var(--loglines-red-v1);
+  color: var(--loglines-red-v4);
+}
+
+.themes-status-red:hover {
+  color: var(--loglines-red-v4);
+
+  span {
+    background-color: var(--loglines-red-v1);
+    color: var(--loglines-red-v4);
+  }
+}
+
+.themes-status-red.active,
+.themes-status-red.active:hover {
+  color: var(--loglines-red-v4);
+}
+
+.themes-status-red.active span,
+.themes-status-red.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-red-v3);
+  color: var(--loglines-white);
+}
+
+.themes-status-red.active .bottom-line {
+  background-color: var(--loglines-red-v3);
+}
+
+.themes-status-red-extra {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-red-extra span {
+  background-color: var(--loglines-extra-red-v1);
+  color: var(--loglines-extra-red-v4);
+}
+
+.themes-status-red-extra:hover {
+  color: var(--loglines-extra-red-v4);
+
+  span {
+    background-color: var(--loglines-extra-red-v1);
+    color: var(--loglines-extra-red-v4);
+  }
+}
+
+.themes-status-red-extra.active,
+.themes-status-red-extra.active:hover {
+  color: var(--loglines-extra-red-v4);
+}
+
+.themes-status-red-extra.active span,
+.themes-status-red-extra.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-extra-red-v1);
+  color: var(--loglines-extra-red-v2);
+}
+
+.themes-status-red-extra.active .bottom-line {
+  background-color: var(--loglines-extra-red-v4);
+}
+
+/* status violet */
+.themes-status-violet {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-violet span {
+  background-color: var(--loglines-extra-violet-v1);
+  color: var(--loglines-extra-violet-v2);
+}
+
+.themes-status-violet:hover {
+  color: var(--loglines-extra-violet-v2);
+
+  span {
+    background-color: var(--loglines-extra-violet-v1);
+    color: var(--loglines-extra-violet-v2);
+  }
+}
+
+.themes-status-violet.active,
+.themes-status-violet.active:hover {
+  color: var(--loglines-extra-violet-v2);
+}
+
+.themes-status-violet.active span,
+.themes-status-violet.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-extra-violet-v3);
+  color: var(--loglines-extra-violet-v4);
+}
+
+.themes-status-violet.active .bottom-line {
+  background-color: var(--loglines-extra-violet-v2);
+}
+
+/* status gray */
+.themes-status-gray {
+  color: var(--loglines-gray-v4);
+}
+
+.themes-status-gray span {
+  background-color: var(--loglines-gray-v2);
+  color: var(--loglines-gray-v6);
+}
+
+.themes-status-gray:hover {
+  color: var(--loglines-gray-v6);
+
+  span {
+    background-color: var(--loglines-gray-v2);
+    color: var(--loglines-gray-v6);
+  }
+}
+
+.themes-status-gray.active,
+.themes-status-gray.active:hover {
+  color: var(--loglines-gray-v6);
+}
+
+.themes-status-gray.active span,
+.themes-status-gray.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-gray-v4);
+  color: var(--loglines-gray-v6);
+}
+
+.themes-status-gray.active .bottom-line {
+  background-color: var(--loglines-gray-v4);
+}
+
+/* status red error */
+.themes-status-red-error {
+  color: var(--loglines-red-v3);
+}
+
+.themes-status-red-error span {
+  background-color: var(--loglines-red-v1);
+  color: var(--loglines-red-v4);
+}
+
+.themes-status-red-error:hover {
+  color: var(--loglines-red-v4);
+
+  span {
+    background-color: var(--loglines-red-v1);
+    color: var(--loglines-red-v4);
+  }
+}
+
+.themes-status-red-error.active,
+.themes-status-red-error.active:hover {
+  color: var(--loglines-red-v3);
+}
+
+.themes-status-red-error.active span,
+.themes-status-red-error.active span:hover {
+  /* make active not impact   */
+  background-color: var(--loglines-red-v3);
+  color: var(--loglines-white);
+}
+
+.themes-status-red-error.active .bottom-line {
+  background-color: var(--loglines-red-v3);
+}
+
+/* Custom Global Class goes here */
+.themes-border-black {
+  border-color: var(--loglines-black);
+}
+.themes-border-color {
+  border-color: var(--loglines-gray-v2);
+}
+
+.themes-border-red {
+  border-color: var(--loglines-red-v3);
+}
+
+.themes-border-red-v2 {
+  border-color: var(--loglines-red-v2);
+}
+
+.themes-border-red-v3 {
+  border-color: var(--loglines-red-v3);
+}
+.themes-border-red-v3-important {
+  border-color: var(--loglines-red-v3) !important;
+}
+
+.themes-border-red-v4 {
+  border-color: var(--loglines-red-v4);
+}
+
+.themes-border-gray {
+  border-color: var(--loglines-gray-v2);
+}
+
+.themes-border-gray-v1 {
+  border-color: var(--loglines-gray-v1);
+}
+
+.themes-border-gray-v2 {
+  border-color: var(--loglines-gray-v2);
+}
+
+.themes-border-gray-v3 {
+  border-color: var(--loglines-gray-v3);
+}
+
+.themes-border-gray-v5 {
+  border-color: var(--loglines-gray-v5);
+}
+
+.themes-border-gray-v6 {
+  border-color: var(--loglines-gray-v6);
+}
+
+.themes-border-yansen-gray-v2 {
+  border-color: var(--yansen-gray-v2);
+}
+
+.themes-border-extra-red-v4 {
+  border-color: var(--loglines-extra-red-v4);
+}
+
+.themes-border-green-v1 {
+  border-color: var(--loglines-green-v1);
+}
+
+.themes-border-green-v2 {
+  border-color: var(--loglines-green-v2);
+}
+
+.themes-border-green-v3 {
+  border-color: var(--loglines-green-v3);
+}
+
+.themes-border-yellow-v1 {
+  border-color: var(--loglines-yellow-v1);
+}
+
+.themes-border-yellow-v2 {
+  border-color: var(--loglines-yellow-v2);
+}
+
+.themes-border-yellow-v3 {
+  border-color: var(--loglines-yellow-v3);
+}
+
+.themes-bg-white {
+  background-color: var(--loglines-white);
+}
+
+.themes-bg-black {
+  background-color: var(--loglines-black);
+}
+
+.themes-text-black {
+  color: var(--loglines-black);
+}
+
+.themes-text-white {
+  color: var(--loglines-white);
+}
+
+/* Bg Color */
+.themes-bg-brand-v1 {
+  background-color: var(--loglines-brand-v1);
+}
+.themes-bg-brand-v2 {
+  background-color: var(--loglines-brand-v2);
+}
+.themes-bg-brand-v3 {
+  background-color: var(--loglines-brand-v3);
+}
+.themes-bg-brand-v4 {
+  background-color: var(--loglines-brand-v4);
+}
+.themes-bg-brand-v5 {
+  background-color: var(--loglines-brand-v5);
+}
+.themes-bg-brand-v6 {
+  background-color: var(--loglines-brand-v6);
+}
+.themes-bg-brand-v7 {
+  background-color: var(--loglines-brand-v7);
+}
+
+.themes-bg-greyblue-v1 {
+  background-color: var(--yansen-greyblue-v1);
+}
+.themes-bg-greyblue-v2 {
+  background-color: var(--yansen-greyblue-v2);
+}
+.themes-bg-greyblue-v3 {
+  background-color: var(--yansen-greyblue-v3);
+}
+.themes-bg-greyblue-v4 {
+  background-color: var(--yansen-greyblue-v4);
+}
+.themes-bg-greyblue-v5 {
+  background-color: var(--yansen-greyblue-v5);
+}
+
+.themes-bg-blue-v1 {
+  background-color: var(--yansen-blue-v1);
+}
+.themes-bg-blue-v2 {
+  background-color: var(--yansen-blue-v2);
+}
+.themes-bg-blue-v3 {
+  background-color: var(--yansen-blue-v3);
+}
+.themes-bg-blue-v4 {
+  background-color: var(--yansen-blue-v4);
+}
+.themes-bg-blue-v5 {
+  background-color: var(--yansen-blue-v5);
+}
+
+.themes-bg-leafgreen-v1 {
+  background-color: var(--yansen-leafgreen-v1);
+}
+.themes-bg-leafgreen-v2 {
+  background-color: var(--yansen-leafgreen-v2);
+}
+.themes-bg-leafgreen-v3 {
+  background-color: var(--yansen-leafgreen-v3);
+}
+.themes-bg-leafgreen-v4 {
+  background-color: var(--yansen-leafgreen-v4);
+}
+.themes-bg-leafgreen-v5 {
+  background-color: var(--yansen-leafgreen-v5);
+}
+
+/* Bg Hover Color */
+.themes-bg-hover-brand-v1:hover {
+  background-color: var(--loglines-brand-v1);
+}
+.themes-bg-hover-brand-v2:hover {
+  background-color: var(--loglines-brand-v2);
+}
+.themes-bg-hover-brand-v3:hover {
+  background-color: var(--loglines-brand-v3);
+}
+.themes-bg-hover-brand-v4:hover {
+  background-color: var(--loglines-brand-v4);
+  color: var(--loglines-white);
+}
+.themes-bg-hover-brand-v5:hover {
+  background-color: var(--loglines-brand-v5);
+  color: var(--loglines-white);
+}
+.themes-bg-hover-brand-v6:hover {
+  background-color: var(--loglines-brand-v6);
+  color: var(--loglines-white);
+}
+.themes-bg-hover-brand-v7:hover {
+  background-color: var(--loglines-brand-v7);
+  color: var(--loglines-white);
+}
+
+.themes-bg-hover-greyblue-v1:hover {
+  background-color: var(--yansen-greyblue-v1);
+}
+.themes-bg-hover-greyblue-v2:hover {
+  background-color: var(--yansen-greyblue-v2);
+}
+.themes-bg-hover-greyblue-v3:hover {
+  background-color: var(--yansen-greyblue-v3);
+}
+.themes-bg-hover-greyblue-v4:hover {
+  background-color: var(--yansen-greyblue-v4);
+}
+.themes-bg-hover-greyblue-v5:hover {
+  background-color: var(--yansen-greyblue-v5);
+}
+
+.themes-bg-hover-blue-v1:hover {
+  background-color: var(--yansen-blue-v1);
+}
+.themes-bg-hover-blue-v2:hover {
+  background-color: var(--yansen-blue-v2);
+}
+.themes-bg-hover-blue-v3:hover {
+  background-color: var(--yansen-blue-v3);
+}
+.themes-bg-hover-blue-v4:hover {
+  background-color: var(--yansen-blue-v4);
+}
+.themes-bg-hover-blue-v5:hover {
+  background-color: var(--yansen-blue-v5);
+}
+
+/* Text Color */
+.themes-text-brand-v1 {
+  color: var(--loglines-brand-v1);
+}
+.themes-text-brand-v2 {
+  color: var(--loglines-brand-v2);
+}
+.themes-text-brand-v3 {
+  color: var(--loglines-brand-v3);
+}
+.themes-text-brand-v4 {
+  color: var(--loglines-brand-v4);
+}
+.themes-text-brand-v5 {
+  color: var(--loglines-brand-v5);
+}
+.themes-text-brand-v5-important {
+  color: var(--loglines-brand-v5) !important;
+}
+.themes-text-brand-v6 {
+  color: var(--loglines-brand-v6);
+}
+.themes-text-brand-v7 {
+  color: var(--loglines-brand-v7);
+}
+
+.themes-text-blue-v1 {
+  color: var(--yansen-blue-v1);
+}
+.themes-text-blue-v2 {
+  color: var(--yansen-blue-v2);
+}
+.themes-text-blue-v3 {
+  color: var(--yansen-blue-v3);
+}
+.themes-text-blue-v4 {
+  color: var(--yansen-blue-v4);
+}
+.themes-text-blue-v5 {
+  color: var(--yansen-blue-v5);
+}
+.themes-text-blue-v5-important {
+  color: var(--yansen-blue-v5) !important;
+}
+
+.themes-text-leafgreen-v1 {
+  color: var(--yansen-leafgreen-v1);
+}
+.themes-text-leafgreen-v2 {
+  color: var(--yansen-leafgreen-v2);
+}
+.themes-text-leafgreen-v3 {
+  color: var(--yansen-leafgreen-v3);
+}
+.themes-text-leafgreen-v4 {
+  color: var(--yansen-leafgreen-v4);
+}
+.themes-text-leafgreen-v5 {
+  color: var(--yansen-leafgreen-v5);
+}
+
+.themes-text-yansen-yellow-v1 {
+  color: var(--yansen-yellow-v1);
+}
+
+.themes-text-yansen-yellow-v2 {
+  color: var(--yansen-yellow-v2);
+}
+
+.themes-text-yansen-yellow-v3 {
+  color: var(--yansen-yellow-v3);
+}
+
+.themes-text-yansen-yellow-v4 {
+  color: var(--yansen-yellow-v4);
+}
+
+.themes-text-yansen-yellow-v5 {
+  color: var(--yansen-yellow-v5);
+}
+
+.themes-text-burnorange-v1 {
+  color: var(--yansen-burnorange-v1);
+}
+
+.themes-text-burnorange-v2 {
+  color: var(--yansen-burnorange-v2);
+}
+
+.themes-text-burnorange-v3 {
+  color: var(--yansen-burnorange-v3);
+}
+
+.themes-text-burnorange-v4 {
+  color: var(--yansen-burnorange-v4);
+}
+
+.themes-text-burnorange-v5 {
+  color: var(--yansen-burnorange-v5);
+}
+
+/* Text Color */
+.themes-text-hover-white:hover {
+  color: var(--loglines-white);
+}
+
+.themes-text-hover-brand-v1:hover {
+  color: var(--loglines-brand-v1);
+}
+.themes-text-hover-brand-v2:hover {
+  color: var(--loglines-brand-v2);
+}
+.themes-text-hover-brand-v3:hover {
+  color: var(--loglines-brand-v3);
+}
+.themes-text-hover-brand-v4:hover {
+  color: var(--loglines-brand-v4);
+}
+.themes-text-hover-brand-v5:hover {
+  color: var(--loglines-brand-v5);
+}
+.themes-text-hover-brand-v6:hover {
+  color: var(--loglines-brand-v6);
+}
+.themes-text-hover-brand-v7:hover {
+  color: var(--loglines-brand-v7);
+}
+
+/* Text Color */
+.themes-text-hover-brand-v1:hover {
+  color: var(--loglines-gray-v1);
+}
+.themes-text-hover-gray-v2:hover {
+  color: var(--loglines-gray-v2);
+}
+.themes-text-hover-gray-v3:hover {
+  color: var(--loglines-gray-v3);
+}
+.themes-text-hover-gray-v4:hover {
+  color: var(--loglines-gray-v4);
+}
+.themes-text-hover-gray-v5:hover {
+  color: var(--loglines-gray-v5);
+}
+.themes-text-hover-gray-v6:hover {
+  color: var(--loglines-gray-v6);
+}
+.themes-text-hover-gray-v7:hover {
+  color: var(--loglines-gray-v7);
+}
+
+/* Border Color */
+.themes-border-brand-v1 {
+  border-color: var(--loglines-brand-v1);
+}
+.themes-border-brand-v2 {
+  border-color: var(--loglines-brand-v2);
+}
+.themes-border-brand-v3 {
+  border-color: var(--loglines-brand-v3);
+}
+.themes-border-brand-v4 {
+  border-color: var(--loglines-brand-v4);
+}
+.themes-border-brand-v5 {
+  border-color: var(--loglines-brand-v5);
+}
+.themes-border-brand-v6 {
+  border-color: var(--loglines-brand-v6);
+}
+.themes-border-brand-v7 {
+  border-color: var(--loglines-brand-v7);
+}
+
+/* Content Background */
+.themes-content {
+  background-color: var(--loglines-gray-v1);
+}
+
+/* Header */
+.themes-icon-brand path {
+  fill: var(--loglines-brand-v5);
+}
+.themes-header {
+  background-color: var(--loglines-brand-v5);
+  color: var(--loglines-white);
+}
+.themes-header-profile {
+  background-color: var(--loglines-white);
+}
+.themes-header-profile-menu {
+  color: var(--loglines-gray-v5);
+}
+.themes-header-profile-menu:hover {
+  background-color: var(--loglines-gray-v1);
+  color: var(--loglines-gray-v5);
+}
+.themes-avatar {
+  color: var(--loglines-brand-v1);
+  background-color: var(--loglines-brand-v2);
+}
+.themes-breadcrumb {
+  color: var(--loglines-white);
+}
+
+/* Sidebar */
+.themes-sidebar-icon path {
+  fill: var(--loglines-white);
+}
+.themes-sidebar-icon-collapse path {
+  fill: var(--loglines-white);
+}
+.themes-sidebar-collapse-button {
+  color: var(--loglines-white);
+}
+.themes-sidebar {
+  background-color: var(--loglines-white);
+}
+.themes-sidebar-header {
+  background-color: var(--loglines-brand-v5);
+}
+
+/* Menu */
+.themes-menu {
+  background-color: var(--loglines-white);
+  color: var(--loglines-gray-v4);
+}
+.themes-menu-active {
+  color: var(--yansen-green-v3);
+  /* background-color: var(--loglines-brand-v5); */
+}
+.themes-menu:hover {
+  color: var(--loglines-green-v3);
+  background-color: var(--yansen-green-v1);
+}
+.themes-menu:active,
+.themes-menu:focus {
+  color: var(--loglines-white);
+  background-color: var(--loglines-green-v1);
+}
+.themes-menu-tooltip {
+  color: var(--loglines-white);
+  background-color: var(--loglines-green-v3);
+}
+
+/* Sub Menu */
+.themes-submenu-active:hover,
+.themes-submenu:hover {
+  background-color: var(--loglines-brand-v1);
+  color: var(--loglines-brand-v5);
+}
+.themes-submenu-active {
+  background-color: var(--loglines-white);
+  color: var(--loglines-brand-v5);
+}
+
+/* Status Color */
+/* span -> total data */
+.themes-status-brand {
+  color: var(--loglines-gray-v5);
+}
+.themes-status-brand span {
+  background-color: var(--loglines-brand-v2);
+  color: var(--loglines-brand-v7);
+}
+.themes-status-brand:hover {
+  color: var(--loglines-brand-v5);
+  span {
+    background-color: var(--loglines-brand-v1);
+    color: var(--loglines-brand-v7);
+  }
+}
+.themes-status-brand.active,
+.themes-status-brand.active:hover {
+  color: var(--loglines-brand-v5);
+}
+.themes-status-brand.active span,
+.themes-status-brand.active span:hover {
+  /* active not impact   */
+  background-color: var(--loglines-brand-v4);
+  color: var(--loglines-white);
+}
+.themes-status-brand.active .bottom-line {
+  background-color: var(--loglines-brand-v4);
+}
+
+/* themes status brand v2 */
+.themes-status-brand-v2 {
+  color: var(--loglines-gray-v6);
+}
+.themes-status-brand-v2 span {
+  background-color: var(--loglines-gray-v3);
+  color: var(--loglines-gray-v6);
+}
+.themes-status-brand-v2:hover {
+  color: var(--loglines-brand-v4);
+  span {
+    background-color: var(--loglines-brand-v2);
+    color: var(--loglines-brand-v4);
+  }
+}
+.themes-status-brand-v2.active,
+.themes-status-brand-v2.active:hover {
+  color: var(--loglines-brand-v4);
+}
+.themes-status-brand-v2.active span,
+.themes-status-brand-v2.active span:hover {
+  /* active not impact   */
+  background-color: var(--loglines-brand-v2);
+  color: var(--loglines-brand-v4);
+}
+.themes-status-brand-v2.active .bottom-line {
+  background-color: var(--loglines-brand-v4);
+}
+
+/* Text Link */
+.themes-text-link {
+  cursor: pointer;
+  color: var(--loglines-brand-v5);
+}
+.themes-text-link:hover {
+  color: var(--loglines-brand-v6);
+}
+.read-only-style {
+  background-color: #f5f5f5;
+  border-color: #ccc;
+  cursor: not-allowed;
+}

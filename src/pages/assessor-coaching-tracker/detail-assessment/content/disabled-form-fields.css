@@ -1,0 +1,22 @@
+/* Add this to your common.styles.css file */
+
+/* This rule will target the actual text area */
+textarea[disabled] {
+  background-color: #E0E5EF !important;
+  border-color: #ccc !important;
+  cursor: not-allowed !important;
+  color: #888 !important;
+}
+
+/* This more specific rule should correctly target the dropdown */
+.form-dropdown-container .react-select__control {
+  background-color: #E0E5EF !important;
+  border-color: #ccc !important;
+  cursor: not-allowed !important;
+}
+
+/* Add these to style the text inside the dropdown */
+.form-dropdown-container .react-select__single-value,
+.form-dropdown-container .react-select__placeholder {
+  color: #888 !important;
+}

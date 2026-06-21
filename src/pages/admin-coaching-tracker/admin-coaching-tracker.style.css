@@ -1,0 +1,19 @@
+.buttonPopUp.container-border {
+    @apply border-[#C1C9DA] border rounded-md mt-[44px]
+}
+
+.buttonPopUp>div {
+    @apply hover:bg-[#EFF7FF] hover:text-[#2766A5] text-size-XS rounded-md
+}
+
+.buttonPopUp>span {
+    @apply pl-5
+}
+
+.overlay-custom>div {
+    @apply right-[10px]
+}
+
+.custom-overlay{
+    @apply right-[20px] !w-[180px]
+}

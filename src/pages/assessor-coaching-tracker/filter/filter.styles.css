@@ -1,0 +1,56 @@
+/* .css-date-picker-container {
+    @apply !w-[150px]
+}
+
+.datepicker-custom .css-date-input-single-container{
+    border-radius: 5px;
+    border-width: 1px;
+    border-color: #c1c9da;
+    height: 40px
+}
+
+.datepicker-custom .css-input-container input {
+    border-radius: 5px;
+    border-width: 0px;
+} */
+
+/* .datepicker-custom .css-input-container input {
+    border: none !important
+} */
+
+/* .datepicker-custom .css-input-label-div > p {
+    @apply bg-white px-1
+}
+
+.datepicker-custom  .css-input-container > div {
+    @apply bg-transparent
+}
+
+.datepicker-custom  .css-input-container > div > input {
+    @apply rounded-none bg-transparent
+}
+*/
+
+.css-14to7pq-control{
+    @apply !h-[40px]
+} 
+
+.datepicker-custom > .css-month-year-picker-container .css-month-year-picker-input-container{
+    @apply rounded-[5px] text-size-XS
+}
+
+.datepicker-custom > .css-month-year-picker-container label p {
+    @apply text-size-XS
+}
+
+.month-year-picker-month-options > div > div {
+    @apply text-[#525D73] hover:bg-[#EFF7FF] hover:!text-[#2766A5]
+}
+
+.months {
+    @apply border-r
+}
+
+.ri-calendar-event-line {
+    @apply !pl-[8px] border-[#909baf]
+}

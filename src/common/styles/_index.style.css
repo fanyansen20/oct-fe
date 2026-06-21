@@ -1,0 +1,29 @@
+@import "dropdown-yansen-kpi.style.css";
+@import "month-year-picker-yansen-kpi.style.css";
+@import "button-yansen-kpi.style.css";
+@import "input-yansen-kpi.style.css";
+@import "modal-yansen.style.css";
+@import "datepicker.style.css";
+@import "table.style.css";
+
+.pagination {
+  @apply gap-2;
+}
+
+.pagination button:disabled {
+  background-color: var(--loglines-gray-v1);
+  color: var(--loglines-white);
+  cursor: not-allowed;
+}
+
+.pagination i {
+  @apply px-2;
+}
+
+.page-of {
+  @apply text-size-XS;
+}
+
+.css-empity-result-container > img {
+  @apply hidden;
+}

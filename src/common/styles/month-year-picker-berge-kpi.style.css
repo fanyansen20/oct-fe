@@ -1,0 +1,21 @@
+.css-month-year-picker-container {
+    @apply h-[40px] text-size-M 4k:text-size-L !flex flex-col justify-end;
+}
+
+.css-month-year-picker-container label div {
+    background-color: var(--loglines-white);
+    height: 1px;
+}
+
+.css-month-year-picker-container label p {
+    @apply mt-[-6.5px] text-size-M 4k:text-size-L;
+}
+
+.css-month-year-picker-container .css-month-year-picker-input-container {
+    @apply h-[40px];
+    border-color: var(--loglines-gray-v2);
+}
+
+.css-month-year-picker-container .css-month-year-picker-month-options {
+    @apply top-[38px];
+}

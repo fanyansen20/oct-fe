@@ -1,0 +1,45 @@
+.css-dropdown-container {
+    @apply h-[40px];
+    @apply 4k:h-[50px];
+}
+
+.css-dropdown-container .css-dropdown {
+    @apply h-[36px] text-size-M;
+    @apply 4k:h-[46px] 4k:text-size-L;
+}
+
+.dropdownParent-style{
+    @apply text-[12px]
+}
+
+.dropdownParent-style .dropdownLabelDiv-style p {
+    @apply 4k:text-[16px] text-[12px];
+}
+
+.css-dropdown-container .css-dropdown .css-b62m3t-container,
+.css-dropdown-container .css-dropdown .css-b62m3t-container .select__control,
+.css-dropdown-container .css-dropdown .select--is-disabled,
+.css-dropdown-container .css-dropdown .select--is-disabled .select__control {
+    @apply h-[inherit] min-h-[inherit] max-h-[inherit];
+}
+
+.select__input-container {
+    @apply !p-0 !m-0;
+}
+
+.select__indicators {
+    @apply h-[inherit];
+}
+
+.select__indicator svg {
+    @apply w-[24px] 4k:w-[34px];
+}
+
+.select__menu-list {
+    @apply !text-size-S
+    2xl:!text-size-M;
+}
+
+/* .dropdownParent-style p {
+    --tw-translate-y: -0.4rem !important;
+} */

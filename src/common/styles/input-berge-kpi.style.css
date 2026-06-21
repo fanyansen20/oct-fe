@@ -1,0 +1,21 @@
+.css-input-container label p {
+    @apply 4k:text-size-L p-0 text-size-XS;
+}
+
+.css-input-label-div:disabled {
+  background-color: #e0e5ef !important;
+}
+
+
+.css-input-container input {
+    @apply h-[40px] text-size-M 4k:text-size-L py-[20px] text-size-XS;
+    border: 1px solid #C1C9DA;
+}
+
+.css-input-label-div{
+    @apply border-white
+}
+
+.inputLabelDiv-style {
+    @apply bg-white
+}

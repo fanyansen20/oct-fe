@@ -1,0 +1,22 @@
+.reset-action {
+    @apply flex w-full
+}
+
+.reset-action>div {
+    @apply w-full
+}
+
+[id$="-placeholder"] {
+    /* your styles here */
+    font-size: 12px;
+    color: #C1C9DA !important
+}
+
+.reset-action>div>button {
+    @apply bg-transparent
+}
+
+body .reset-action .ri-eye-line,
+body .reset-action .ri-eye-off-line {
+    top: 0px !important;
+}

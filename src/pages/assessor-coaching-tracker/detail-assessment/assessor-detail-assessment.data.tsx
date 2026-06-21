@@ -1,0 +1,170 @@
+export const areaOfWeaknessDraft = [
+  {
+    area_of_weakness: "Showed hesitancy when giving orders",
+    area: "Behavioral",
+    gap_addressed: "Pending",
+    remarks: "-",
+    no: 1,
+    latest_assessor: "-",
+    latest_vessel: "-",
+    last_update: "-",
+  },
+  {
+    area_of_weakness: "Improve situational awareness",
+    area: "Behavioral",
+    gap_addressed: "Pending",
+    remarks: "-",
+    no: 2,
+    latest_assessor: "-",
+    latest_vessel: "-",
+    last_update: "-",
+  },
+  {
+    area_of_weakness:
+      "Uncertainty of some aspects like circulation system monitoring. ",
+    area: "Behavioral",
+    gap_addressed: "Pending",
+    remarks: "-",
+    no: 3,
+    latest_assessor: "-",
+    latest_vessel: "-",
+    last_update: "-",
+  },
+  {
+    area_of_weakness:
+      "Struggled with understanding engine system associations andconnections ",
+    area: "Technical",
+    gap_addressed: "Pending",
+    remarks: "-",
+    no: 4,
+    latest_assessor: "-",
+    latest_vessel: "-",
+    last_update: "-",
+  },
+  {
+    area_of_weakness: "Displayed signs of tension under pressure.",
+    area: "Technical",
+    gap_addressed: "Pending",
+    remarks: "-",
+    no: 5,
+    latest_assessor: "-",
+    latest_vessel: "-",
+    last_update: "-",
+  },
+];
+
+export const areaOfWeaknessIP = [
+  {
+    area_of_weakness: "Showed hesitancy when giving orders",
+    area: "Behavioral",
+    gap_addressed: "No",
+    remarks:
+      "Demonstrates limited understanding. Inconsistencies and inaccuracies w",
+    no: 1,
+    latest_assessor: "Elias Thorn",
+    latest_vessel: "yansen Mafadi",
+    last_update: "01 Jun 2025",
+  },
+  {
+    area_of_weakness: "Improve situational awareness",
+    area: "Behavioral",
+    gap_addressed: "Pending",
+    remarks: "-",
+    no: 2,
+    latest_assessor: "-",
+    latest_vessel: "-",
+    last_update: "-",
+  },
+  {
+    area_of_weakness:
+      "Uncertainty of some aspects like circulation system monitoring. ",
+    area: "Behavioral",
+    gap_addressed: "Yes",
+    remarks: "-",
+    no: 3,
+    latest_assessor: "Jaxon Reidmore",
+    latest_vessel: "yansen Everest",
+    last_update: "28 May 2025",
+  },
+  {
+    area_of_weakness:
+      "Struggled with understanding engine system associations andconnections",
+    area: "Technical",
+    gap_addressed: "Yes",
+    remarks: "-",
+    no: 4,
+    latest_assessor: "Jaxon Reidmore",
+    latest_vessel: "yansen Mafadi",
+    last_update: "28 May 2025",
+  },
+  {
+    area_of_weakness: "Displayed signs of tension under pressure.",
+    area: "Technical",
+    gap_addressed: "Yes",
+    remarks: "-",
+    no: 5,
+    latest_assessor: "Theo Varmund",
+    latest_vessel: "yansen Mafadi",
+    last_update: "28 May 2025",
+  },
+];
+
+export const areaOfWeaknessCompleted = [
+  {
+    area_of_weakness: "Showed hesitancy when giving orders",
+    area: "Behavioral",
+    gap_addressed: "Yes",
+    remarks: "Demonstrate with a good technique",
+    no: 1,
+    latest_assessor: "Elias Thorn",
+    latest_vessel: "yansen Mafadi",
+    last_update: "01 Jun 2025",
+  },
+  {
+    area_of_weakness: "Improve situational awareness",
+    area: "Behavioral",
+    gap_addressed: "Yes",
+    remarks: "Crew is more helpful in critical situations.",
+    no: 2,
+    latest_assessor: "Chris .IP",
+    latest_vessel: "yansen Mafadi",
+    last_update: "01 Jun 2025",
+  },
+  {
+    area_of_weakness:
+      "Uncertainty of some aspects like circulation system monitoring. ",
+    area: "Behavioral",
+    gap_addressed: "Yes",
+    remarks: "-",
+    no: 3,
+    latest_assessor: "Jaxon Reidmore",
+    latest_vessel: "yansen Everest",
+    last_update: "28 May 2025",
+  },
+  {
+    area_of_weakness:
+      "Struggled with understanding engine system associations andconnections ",
+    area: "Technical",
+    gap_addressed: "Yes",
+    remarks: "-",
+    no: 4,
+    latest_assessor: "Jaxon Reidmore",
+    latest_vessel: "yansen Mafadi",
+    last_update: "28 May 2025",
+  },
+  {
+    area_of_weakness: "Displayed signs of tension under pressure.",
+    area: "Technical",
+    gap_addressed: "Yes",
+    remarks: "-",
+    no: 5,
+    latest_assessor: "Theo Varmund",
+    latest_vessel: "yansen Mafadi",
+    last_update: "28 May 2025",
+  },
+];
+
+export const areaOpt = [
+  { label: "Behavioural", value: "Behavioral" },
+  { label: "Technical", value: "Technical" },
+];

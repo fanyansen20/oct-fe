@@ -1,0 +1,51 @@
+/* .buttonPopUp.container-border {
+    @apply border-[#C1C9DA] border rounded-md mt-[44px]
+}
+
+.buttonPopUp>div {
+    @apply hover:bg-[#EFF7FF] hover:text-[#2766A5] text-size-XS rounded-md
+}
+
+.buttonPopUp>span {
+    @apply pl-5
+}
+
+.overlay-custom>div {
+    @apply right-[10px]
+}
+
+.css-tab-item-count {
+    @apply pb-[10px]
+}
+
+.css-tab-item-count span {
+    @apply p-1
+}
+
+.tabmaster-side-B>form {
+    @apply !w-[100px]
+} */
+
+body .tooltip > div > div:nth-last-child(){
+    @apply !hidden
+}
+
+.arrow-up {
+    @apply invisible
+}
+
+.overlay-custom {
+    @apply right-[20px] !w-[150px]
+}
+
+.overlay-custom {
+    @apply !w-[150px] z-50
+}
+
+.tooltip > .css-form-input-container > div > .inputParent-style.css-input-container {
+    @apply w-[400px] min-w-[200px]
+}
+
+.css-form-input-container > div {
+    @apply justify-end
+}

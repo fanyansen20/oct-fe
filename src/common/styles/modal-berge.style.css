@@ -1,0 +1,6 @@
+.loglines-modal.fade-in{
+    @apply bg-[#C1C9DA] bg-opacity-50
+}
+.loglines-modal .down {
+    @apply p-0
+}

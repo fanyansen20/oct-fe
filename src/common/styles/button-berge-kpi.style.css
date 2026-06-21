@@ -1,0 +1,19 @@
+.css-loglines-button {
+    @apply !h-[40px] text-size-XS;
+    @apply 4k:!h-[50px] 4k:text-size-L;
+}
+
+.button-red {
+    border-color: #FFEEEA;
+    background-color: #FFEEEA;
+    color: #D47B5C;
+}
+
+/* .button-default {
+    border-color: #C1C9DA;
+    color: #525D73;
+} */
+
+/* .css-input-container label p {
+    font-size: 12px !important;
+} */

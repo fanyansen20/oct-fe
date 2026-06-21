@@ -1,0 +1,7 @@
+.bread-crumb {
+    @apply lg:flex text-size-L tracking-tight cursor-default capitalize h-full items-center;
+}
+
+.icon {
+    @apply text-size-XL;
+}

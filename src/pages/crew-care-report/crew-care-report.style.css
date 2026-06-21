@@ -1,0 +1,6 @@
+table .title{
+    @apply text-[#74A8DC] text-[9.83px] w-1/2
+}
+table .value{
+    @apply text-[#0c223d] text-size-XS w-1/2
+}
